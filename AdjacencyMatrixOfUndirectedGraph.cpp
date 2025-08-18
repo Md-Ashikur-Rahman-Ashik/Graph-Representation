@@ -4,7 +4,6 @@
 // 0 2
 // 3 0
 // 1 3
-// 1 3
 // 3 4
 
 #include <bits/stdc++.h>
@@ -35,6 +34,19 @@ int main()
     {
         int firstValue, secondValue;
         cin >> firstValue >> secondValue;
+
+        adjacencyMatrix[firstValue][secondValue] = 1;
+        adjacencyMatrix[secondValue][firstValue] = 1;
+    }
+
+    for (int i = 0; i < numberOfNode; i++)
+    {
+        for (int j = 0; j < numberOfNode; j++)
+        {
+            cout << adjacencyMatrix[i][j] << " ";
+        }
+
+        cout << endl;
     }
 
     return 0;
